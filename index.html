@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marineide Batista, BI e automação</title>
+<meta name="claude:search" content="Site de portfólio de Marineide Batista, analista de BI e automação. Abre com três projetos que podem ser testados em abas: gestão de frota, chat com o analista e ganhos em supply chain. Conta também a criação do primeiro BI do time de implantação, resultados, trajetória e contato. Barra lateral grafite, fundo claro e demonstrações em roxo. Também chamado de portfólio profissional ou currículo online.">
+<meta name="description" content="Marineide Batista, analista de BI e automação. Teste os painéis e aplicativos na própria página.">
+<meta property="og:title" content="Marineide Batista | BI e automação">
+<meta property="og:description" content="Teste os painéis e aplicativos na própria página.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--p:#3a3a40;--ink:#1b1b1e;--mu:#5a5a61;--ln:#d9d9dc;--pale:#f4f4f5;--v:#5b3a8c;color-scheme:light}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.55 Figtree,"Segoe UI",Arial,sans-serif;display:grid;grid-template-columns:290px minmax(0,1fr)}
+h1,h2,h3,p,ul,ol{margin:0}ul,ol{padding:0;list-style:none}button{font:inherit;cursor:pointer}
+h1{font-size:clamp(2rem,3.9vw,3.1rem);font-weight:800;line-height:1.06;letter-spacing:-.025em;max-width:19ch;text-wrap:balance}
+h2{font-size:clamp(1.6rem,2.8vw,2.1rem);font-weight:800;line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+h3{font-size:1.3rem;font-weight:800;line-height:1.2}
+:focus-visible{outline:3px solid var(--v);outline-offset:3px}
+/* lateral */
+aside{background:#232327;color:#fff;position:sticky;top:0;height:100vh;padding:36px 28px;display:flex;flex-direction:column;gap:22px;overflow-y:auto}
+aside :focus-visible{outline-color:#fff}
+.nm{font-size:1.75rem;font-weight:800;line-height:1.05;letter-spacing:-.02em}aside p{color:#cfcfd3}
+aside nav{display:grid}aside nav a{color:#fff;text-decoration:none;padding:11px 0;border-top:1px solid #45454c;font-weight:600}aside nav a:hover{text-decoration:underline}
+.fale{margin-top:auto;display:grid;gap:10px}.fale a{color:#fff;font-size:.95rem;overflow-wrap:anywhere}
+.btn{display:flex;align-items:center;justify-content:center;min-height:48px;padding:8px 16px;border-radius:8px;background:#fff;font-weight:600;text-decoration:none}.fale .btn{color:var(--ink)}.btn:hover{background:#e4e4e6}
+/* conteúdo */
+main>*{padding:clamp(36px,5vw,68px) clamp(18px,4vw,56px)}
+.ab{background:#e4e4e6;padding-bottom:0}.ab>p{margin:16px 0 34px;font-size:1.15rem;max-width:58ch}
+.tabs{display:flex;gap:6px}
+.tabs button{flex:1;border:0;border-radius:12px 12px 0 0;background:#cfcfd3;color:var(--ink);padding:13px 16px;font-weight:600;text-align:left;line-height:1.25}
+.tabs button[aria-selected=true]{background:var(--pale);color:var(--v);font-weight:800}
+.pn{background:var(--pale);padding-top:30px}.pn>div>p{margin-top:8px;max-width:68ch}.pn .gv{margin-top:22px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.duo>div>p{margin-top:12px}
+/* app */
+.app{width:min(380px,100%);justify-self:center;height:620px;display:flex;flex-direction:column;background:#f3eff9;border:9px solid var(--ink);border-radius:34px;overflow:hidden;font-size:14px;line-height:1.4}
+.app .h{background:#5b3a8c;color:#fff;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.app .h b{display:block;font-size:17px}.app .h small{font-size:13px;color:#e6dcf5}
+.seg{display:flex;gap:4px}.seg button{border:0;border-radius:99px;min-height:36px;padding:4px 13px;font-weight:600;font-size:14px;background:#ffffff26;color:#fff}
+.seg button[aria-pressed=true]{background:#fff;color:#5b3a8c}
+.who{background:#fff;padding:10px 16px;display:flex;gap:10px;align-items:center;border-bottom:1px solid var(--ln)}
+.who i{width:36px;height:36px;border-radius:50%;background:#5b3a8c;color:#fff;display:grid;place-items:center;font-style:normal;font-weight:800;flex:none}
+.who b{display:block}.who span{color:var(--mu);font-size:13px}
+.log{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:6px}
+.log p{max-width:84%;padding:9px 13px;border-radius:14px}
+.log .q{align-self:flex-end;background:#7a55b0;color:#fff}.log .r{background:#fff;border:1px solid var(--ln);align-self:flex-start}
+.log small{font-size:13px;color:var(--mu)}.log .s{align-self:flex-end}
+.ask{padding:10px 12px 14px;background:#fff;border-top:1px solid var(--ln)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.chips button{flex:1 1 auto;border:1px solid #5b3a8c;border-radius:99px;min-height:36px;padding:3px 10px;background:#fff;color:#5b3a8c;font-weight:600;font-size:13px}
+.chips button[aria-pressed=true]{background:#5b3a8c;color:#fff}
+.ask form{display:flex;gap:8px}
+.ask input{flex:1;font:16px Figtree,Arial,sans-serif;border:1px solid #8a8a91;border-radius:8px;padding:8px 10px;min-height:44px;background:#fff;color:var(--ink)}
+.ask form button{border:0;border-radius:8px;background:#5b3a8c;color:#fff;font-weight:600;padding:0 14px}
+.note{font-size:.9rem;margin-top:12px;text-align:center}
+/* gestão à vista */
+.gv{background:#efeef1;border:1px solid var(--ln);border-radius:14px;overflow:hidden;margin-top:24px;font-size:15px;line-height:1.35}
+.gv .gh{background:#5b3a8c;color:#fff;padding:16px 20px;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center}
+.gh b{display:block;font-size:1.25rem}.gh label{display:flex;align-items:center;gap:8px}
+.gh select{font:16px Figtree,Arial,sans-serif;min-height:44px;padding:6px 10px;border:0;border-radius:8px;background:#fff;color:var(--ink)}
+.gb{padding:18px 20px 20px}.gb h4{margin:22px 0 10px;font-size:1.05rem}
+.gk{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.gk div,.gp>div{background:#fff;border-radius:10px;padding:12px 14px}
+.gk b{display:block;font-size:1.65rem;line-height:1.2}.gk span,.gk small,.eg small{color:var(--mu);font-size:13px}
+.eg{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.eg button{border:2px solid #fff;border-radius:10px;background:#fff;color:var(--ink);padding:10px;text-align:left;font-size:14px;line-height:1.25;display:flex;flex-direction:column;gap:3px}
+.eg button b{font-size:1.6rem;line-height:1.1;margin-top:auto}.eg button strong{color:#5b3a8c;font-size:13px}.eg button[aria-pressed=true]{border-color:#5b3a8c;background:#f3eff9}
+.gp{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.gp h4{margin-top:4px}
+.it{display:grid;grid-template-columns:104px 1fr 62px;gap:12px;align-items:center;padding:6px 0}.it>span:last-child{text-align:right;font-weight:600}
+.tr{position:relative;height:13px;background:#e6e4ea;border-radius:7px}.tr i{display:block;height:100%;border-radius:7px;background:#bda6dd}.tr.x i{background:#5b3a8c}.tr u{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink)}
+.mo{display:flex;gap:8px;height:216px}.mo div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;text-align:center;font-size:13px}.mo i{display:block;background:#5b3a8c}.mo i.e{background:#8f8f97}.mo span{margin-top:6px;color:var(--mu)}
+.gv .f{color:var(--mu);font-size:13px;margin:12px 0 0;max-width:none}
+/* painel */
+.gh .seg{flex-wrap:wrap}.gh .seg button{min-height:42px}.gh .seg button[aria-pressed=true]{color:#5b3a8c}
+.kp{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.kp div{background:#fff;border-radius:10px;padding:12px 14px}.kp span{color:var(--mu);font-size:13px}.kp b{display:block;font-size:1.65rem;line-height:1.2}
+.cols{display:flex;gap:5px;height:210px}.cols div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;text-align:center;font-size:13px;color:var(--mu)}
+.cols i{background:#5b3a8c;display:block;margin-bottom:6px;min-height:2px}
+.hb{margin-bottom:14px}.hb div{display:flex;justify-content:space-between;gap:8px}.hb i{display:block;height:13px;border-radius:7px;background:#5b3a8c;margin-top:5px}
+/* primeiro BI */
+.pb{background:var(--v);color:#fff}.pb>p{margin-top:12px;max-width:62ch;font-size:1.1rem}.pb :focus-visible{outline-color:#fff}
+.ad{display:grid;grid-template-columns:1fr 2fr;gap:12px;margin-top:28px}.ad>div{border-radius:12px;padding:20px 22px}.ad .a{border:2px dashed #bda6dd}.ad .d{background:#fff;color:var(--ink)}
+.ad b{display:block;font-size:1.2rem;line-height:1.25;margin-bottom:6px}
+.ap{display:grid;grid-template-columns:1fr 1fr;gap:34px 40px;margin-top:36px}.ap p{margin:8px 0 14px}.ap button{min-height:46px;padding:8px 18px;border:2px solid #fff;border-radius:8px;background:none;color:#fff;font-weight:600}.ap button:hover{background:#fff;color:var(--v)}
+/* processos */
+.pr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 52px;margin-top:32px}.pr p{margin-top:8px;color:var(--mu)}
+.big{font-size:clamp(3rem,6vw,4.6rem);font-weight:800;line-height:1;letter-spacing:-.04em;margin-bottom:10px}
+.vs{margin-top:18px;display:grid;gap:6px;font-size:.95rem}.vs i{display:block;height:26px;background:#bdbdc2}.vs i.n{width:45.5%;background:var(--v)}
+.mg{margin-top:18px;display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;font-size:.95rem;font-weight:600}.mg span{display:block;border:2px solid var(--p);border-radius:8px;padding:8px 12px}.mg span+span{margin-top:8px}.mg .o{background:var(--p);color:#fff}
+/* trajetória */
+.tj{background:#232327;color:#fff}.tj>p{color:#cfcfd3;margin-top:12px;max-width:62ch}
+.ln{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:36px}
+.ln li{border-top:4px solid #8f8f97;padding:22px 20px 0 0;position:relative}.ln li::before{content:"";position:absolute;top:-11px;left:0;width:18px;height:18px;border-radius:50%;background:#fff}
+.ln li:last-child{border-color:#bda6dd}.ln li:last-child::before{background:#bda6dd}
+.ln b{display:block;font-size:1.1rem;line-height:1.25;margin:4px 0}.ln span{color:#cfcfd3;font-size:.95rem}.ln p{margin-top:8px;font-size:1rem}
+.bs{display:grid;grid-template-columns:1.25fr 1fr;gap:52px}.bs dl{margin:20px 0 0}.bs dl div{padding:12px 0;border-bottom:1px solid var(--ln)}.bs dt{font-weight:800}.bs dd{margin:0;color:var(--mu)}
+footer{background:#e4e4e6;font-size:.95rem;padding-block:24px!important}
+@media(max-width:1000px){body{display:block}aside{position:static;height:auto;padding:24px clamp(18px,4vw,56px);gap:14px}aside nav{display:flex;flex-wrap:wrap;gap:0 22px}aside nav a{border:0;padding:8px 0}.fale{margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px}}
+@media(max-width:1180px){.eg{grid-template-columns:repeat(4,minmax(0,1fr))}.gk{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:860px){.gp,.duo,.bs,.ap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.pr,.ln,.ad{grid-template-columns:minmax(0,1fr)}.ln{margin-left:8px}.ln li{border-top:0;border-left:4px solid #8f8f97;padding:0 0 26px 24px}.ln li::before{top:2px;left:-11px}}
+@media(max-width:600px){.tabs button{padding:11px 9px;font-size:.92rem;text-align:center}.eg,.gk{grid-template-columns:repeat(2,minmax(0,1fr))}.gb{padding:14px 12px}.it{grid-template-columns:96px 1fr 54px;gap:8px}.mo{gap:5px}.kp{grid-template-columns:1fr 1fr}.kp div:first-child{grid-column:1/-1}.cols{gap:3px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<aside>
+<div><div class="nm">Marineide Batista</div><p style="margin-top:8px">BI e automação de processos<br>Mogi das Cruzes, SP</p></div>
+<nav aria-label="Seções"><a href="#testar">Teste os projetos</a><a href="#primeiro">O primeiro BI do time</a><a href="#processos">O que mudou</a><a href="#trajetoria">Minha trajetória</a><a href="#base">Ferramentas e estudos</a></nav>
+<div class="fale"><a class="btn" href="https://wa.me/5511943904114" target="_blank" rel="noopener">WhatsApp (11) 94390-4114</a><a href="mailto:marineidee26@gmail.com">marineidee26@gmail.com</a><a href="https://www.linkedin.com/in/marineide-batista-89b760257/" target="_blank" rel="noopener">LinkedIn</a></div>
+</aside>
+<main>
+<div class="ab" id="testar"><h1>Comecei no estoque. Hoje crio os painéis e aplicativos da operação.</h1>
+<p>Criei o primeiro BI do time de implantação e também os aplicativos que você pode testar abaixo, com dados fictícios.</p>
+<div class="tabs" role="tablist" aria-label="Projetos"><button role="tab" type="button" id="t1" aria-controls="p1">Gestão de frota</button><button role="tab" type="button" id="t2" aria-controls="p2">Chat com o analista</button><button role="tab" type="button" id="t3" aria-controls="p3">Supply chain</button></div></div>
+<div class="pn" id="p1" role="tabpanel" aria-labelledby="t1"><div><h3>Mostra em qual etapa cada entrega parou</h3><p>Criei em Power Apps, lendo uma lista do SharePoint. Filtre por cliente ou toque em uma etapa para ver os veículos parados há mais tempo.</p><div class="gv"><div class="gh"><div><b>Implantação de Frota</b>Carteira pendente de entrega</div><label for="gvc">Cliente <select id="gvc"></select></label></div>
+<div class="gb"><div class="gk" id="gvk" aria-live="polite"></div>
+<h4>Ativos por etapa</h4><div class="eg" id="et" role="group" aria-label="Etapa"></div>
+<div class="gp"><div><h4 id="etT"></h4><div id="etL"></div><p class="f" id="etF"></p></div>
+<div><h4>Valor por mês, em R$ mi</h4><div class="mo" id="gvm"></div><p class="f">Cinza: entregue. Roxo: previsto.</p></div></div>
+<p class="f">Simulação: clientes, veículos, valores e metas são fictícios.</p></div></div></div></div>
+<div class="pn" id="p2" role="tabpanel" aria-labelledby="t2"><div class="duo"><div><h3>Leva a dúvida do relatório até a pessoa certa</h3><p>Quem está no Power BI pergunta sobre um contrato sem sair da tela. O aplicativo, feito em Power Apps, avisa o analista responsável pelo Outlook.</p><p>A pergunta fica guardada no Microsoft Lists, e o histórico do contrato não se perde em e-mails soltos.</p></div>
+<div style="display:grid"><div class="app" role="group" aria-label="Demonstração do aplicativo Chat com o analista">
+   <div class="h"><div><b id="ttl"></b><small>Histórico de tratativas</small></div><div class="seg" id="ctr"></div></div>
+   <div class="who"><i id="ini"></i><div><b id="an"></b><span id="cli"></span></div></div>
+   <div class="log" id="log" aria-live="polite" tabindex="0" aria-label="Conversa"></div>
+   <div class="ask"><div class="chips" id="sub" role="group" aria-label="Assunto"></div>
+    <form id="fm"><input id="msg" aria-label="Pergunta ao analista" autocomplete="off"><button>Enviar</button></form></div>
+  </div>
+<p class="note">Teste: escolha um assunto e envie. Simulação com dados fictícios.</p></div></div></div>
+<div class="pn" id="p3" role="tabpanel" aria-labelledby="t3"><div><h3>Soma os ganhos de cada iniciativa em uma só moeda</h3><p>Reúne frete, negociação e estoque. Troque o ano e a moeda para recalcular os números.</p><div class="gv"><div class="gh"><div><b>Ganhos em Supply Chain</b>Frete, negociação e estoque</div><div style="display:flex;flex-wrap:wrap;gap:10px 28px"><div class="seg" id="yr" role="group" aria-label="Ano"></div><div class="seg" id="cu" role="group" aria-label="Moeda"></div></div></div>
+<div class="gb"><div class="kp"><div><span>Total de ganhos</span><b id="k1"></b></div><div><span>Já capturado</span><b id="k2"></b></div><div><span>Iniciativas</span><b id="k3"></b></div></div>
+<div class="gp"><div><h4>Ganhos por mês</h4><div class="cols" id="cols"></div></div><div><h4>Ganhos por filial</h4><div id="fil"></div></div></div>
+<p class="f">Dados e câmbio fictícios (USD 5,40 e EUR 5,85). Demonstração feita para a web.</p></div></div></div></div>
+
+<section class="pb" id="primeiro"><h2>Criei o primeiro BI do time de implantação</h2><p>Fui pioneira nesse projeto. O time não tinha um painel para acompanhar a operação, e hoje tem.</p>
+<div class="ad"><div class="a"><b>Antes</b>Sem BI e sem uma visão do CAPEX.</div><div class="d"><b>Hoje</b>O time vê o CAPEX atual e tem controle da implantação em um só BI.</div></div>
+<div class="ap"><div><h3>Aplicativo de gestão de frota</h3><p>Mostra a carteira pendente por etapa, com prazo, valor e previsão de entrega.</p><button type="button" data-t="0">Testar gestão de frota</button></div>
+<div><h3>Aplicativo de conversa integrado ao BI</h3><p>Quem está no relatório pergunta sobre um contrato, e o analista responsável recebe por e-mail.</p><button type="button" data-t="1">Testar chat com o analista</button></div></div></section>
+
+<section id="processos"><h2>O que mudou nos processos em que trabalhei</h2><div class="pr">
+<div><div class="big">54,5%</div><h3>menos tempo para fechar os caixas</h3><p>Liderei a automação do fechamento de PDVs de uma rede de supermercados.</p><div class="vs">Antes<i></i>Depois<i class="n"></i></div></div>
+<div><div class="big">9 mil</div><h3>registros mantidos em uma lista única</h3><p>Um fluxo em Power Automate reconhece cada registro por uma chave e não cria duplicados.</p><div class="mg"><div><span>Planilha 1</span><span>Planilha 2</span></div><b aria-hidden="true">→</b><span class="o">Microsoft Lists</span></div></div>
+<div><div class="big">20+</div><h3>dashboards entregues</h3><p>Em Power BI e Excel, com indicadores financeiros e operacionais.</p></div>
+<div><div class="big">25+</div><h3>clientes no mesmo padrão de acompanhamento</h3><p>Também apresento os resultados aos 10 principais.</p></div></div></section>
+
+<section class="tj" id="trajetoria"><h2>Do almoxarifado à implantação</h2><p>Passei pelo estoque, pelo contas a receber e pelo financeiro antes do BI. Por isso conheço a rotina por trás de cada indicador.</p><ol class="ln">
+<li><span>2019 a 2023</span><b>Jovem Aprendiz e Almoxarife</b><span>Grupo Semar</span><p>Controle de estoque e inventários.</p></li>
+<li><span>2023 a 2024</span><b>Contas a Receber</b><span>Grupo Semar</span><p>Auditoria de vendas e divergências de cartões.</p></li>
+<li><span>2025 a 2026</span><b>Analista Financeira</b><span>Grupo Semar</span><p>Painéis financeiros, SQL e projeção de caixa de até 12 meses.</p></li>
+<li><span>2026 até hoje</span><b>Analista de Implantação Sênior</b><span>Grupo Vamos</span><p>Primeiro BI do time, com backlog, entregas e CAPEX, e dois aplicativos.</p></li></ol></section>
+
+<section class="bs" id="base"><div><h2>O que uso em cada etapa</h2><dl>
+<div><dt>Organizar a base</dt><dd>SQL, PostgreSQL, Power Query e Excel avançado</dd></div>
+<div><dt>Calcular e mostrar</dt><dd>Power BI, DAX e modelagem de dados</dd></div>
+<div><dt>Criar aplicativos</dt><dd>Power Apps, Microsoft Lists e SharePoint</dd></div>
+<div><dt>Tirar o trabalho manual</dt><dd>Power Automate e Outlook</dd></div>
+<div><dt>Falar a língua do financeiro</dt><dd>Fluxo de caixa, PMR, PMP e conciliação bancária</dd></div></dl></div>
+<div><h2>Estudos</h2><dl>
+<div><dt>Engenharia de Software</dt><dd>Cruzeiro do Sul, cursando</dd></div>
+<div><dt>Tecnologia em Logística</dt><dd>Universidade de Mogi das Cruzes</dd></div>
+<div><dt>Power BI, Excel e Indicadores Financeiros</dt><dd>Senai, de 2023 a 2026</dd></div>
+<div><dt>Gestão Financeira e Fluxo de Caixa</dt><dd>Sebrae, 2026</dd></div></dl></div></section>
+<footer>Procuro vaga em BI, dados ou automação, híbrida ou remota. Me chame no <a href="https://wa.me/5511943904114" target="_blank" rel="noopener" style="color:inherit;font-weight:600">WhatsApp</a>.</footer>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i);
+// Botões de escolha única
+const seg=(id,opts,get,set)=>{const d=()=>{$(id).replaceChildren(...opts.map(([v,l])=>{const b=document.createElement('button');b.type='button';b.textContent=l;b.setAttribute('aria-pressed',v===get());b.onclick=()=>{set(v);d();$(id).children[opts.findIndex(o=>o[0]===v)].focus({preventScroll:true})};return b}))};d()};
+
+// Aplicativo (dados fictícios)
+const Q={Prazo:['Qual a previsão de entrega?','A entrega está prevista para a próxima semana.'],Documentos:['Falta algum documento?','Falta apenas a assinatura do cliente.'],Entrega:['O veículo já foi faturado?','Sim, faturado. Agora aguarda o transporte.']};
+const C=[{n:'001',cli:'Alfa Transportes',an:'Marineide',m:[['q','Qual o motivo do atraso?'],['s','Respondido'],['r','O emplacamento terminou hoje. A entrega segue normalmente.']]},{n:'002',cli:'Beta Logística',an:'Rafael',m:[['q','O contrato já foi assinado?'],['s','Respondido'],['r','Sim, a documentação está completa.']]}];
+let c=0,s='Prazo';
+const draw=()=>{const x=C[c];$('ttl').textContent='Contrato '+x.n;$('ini').textContent=x.an[0];$('an').textContent=x.an;$('cli').textContent='Analista responsável, '+x.cli;
+ $('log').replaceChildren(...x.m.map(([k,t])=>{const e=document.createElement(k==='s'?'small':'p');e.className=k;e.textContent=t;return e}));$('log').scrollTop=1e6};
+seg('ctr',[[0,'001'],[1,'002']],()=>c,v=>{c=v;draw()});
+seg('sub',Object.keys(Q).map(k=>[k,k]),()=>s,v=>{s=v;$('msg').value=Q[v][0]});
+$('msg').value=Q[s][0];
+$('fm').onsubmit=e=>{e.preventDefault();const t=$('msg').value.trim();if(!t)return;const x=C[c],st=['s','E-mail enviado ao analista'],a=t===Q[s][0]?Q[s][1]:'Recebi sua pergunta e respondo por aqui em breve.';
+ x.m.push(['q',t],st);$('msg').value='';draw();setTimeout(()=>{st[1]='Respondido';x.m.push(['r',a]);draw()},1400)};
+draw();
+
+// Gestão à vista (dados fictícios gerados aqui): etapa, meta em dias, quantidade, dias típicos
+const E=[['Reserva de estoque',4,26,9],['Movimentação',6,14,5],['Orçamento',5,18,8],['Pendência do fornecedor',4,3,3],['Aprovação',6,11,7],['Em preparação',15,12,17],['Liberação',5,10,4]];
+const CL=['Alfa Transportes','Beta Logística','Gama Alimentos','Delta Agro'],MS=['out','nov','dez','jan','fev','mar'];
+let sd=7;const rnd=()=>(sd=sd*16807%2147483647)/2147483647;
+const V=E.flatMap(([,,q,t],e)=>Array.from({length:q},()=>({e,c:Math.floor(rnd()*4),d:Math.max(1,Math.round(t*(.3+rnd()*1.4))),v:.15+rnd()*.3,m:2+Math.floor(rnd()*4)})));
+const G=Array.from({length:44},()=>({c:Math.floor(rnd()*4),v:.15+rnd()*.3,m:Math.floor(rnd()*3)}));
+V.forEach((x,i)=>x.id='V-'+(101+i));
+let k=-1,cl=-1;
+const n1=v=>v.toLocaleString('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:1}),val=l=>l.reduce((a,x)=>a+x.v,0),avg=l=>l.length?l.reduce((a,x)=>a+x.d,0)/l.length:0,late=l=>l.filter(x=>x.d>E[x.e][1]).length;
+const bar=(l,v,g,mx,u)=>`<div class="it"><span>${l}</span><div class="tr${v>g?' x':''}"><i style="width:${v/mx*100}%"></i><u style="left:${g/mx*100}%"></u></div><span>${u}</span></div>`;
+const gv=()=>{const P=V.filter(x=>cl<0||x.c===cl),H=G.filter(x=>cl<0||x.c===cl),dz=H.filter(x=>x.m===2);
+ $('gvk').innerHTML=[['Ativos pendentes',P.length,'em sete etapas'],['Valor a entregar','R$ '+n1(val(P))+' mi','carteira em andamento'],['Dias na etapa',n1(avg(P)),'média por ativo'],['Fora da meta',late(P),Math.round(late(P)/P.length*100)+'% da carteira'],['Entregues no mês',dz.length,'R$ '+n1(val(dz))+' mi']].map(a=>`<div><span>${a[0]}</span><b>${a[1]}</b><small>${a[2]}</small></div>`).join('');
+ $('et').innerHTML=E.map((e,i)=>{const l=P.filter(x=>x.e===i),t=late(l);return `<button type="button" aria-pressed="${i===k}">${e[0]}<b>${l.length}</b><small>R$ ${n1(val(l))} mi</small><strong>${t?t+' fora da meta':'Na meta'}</strong></button>`}).join('');
+ [...$('et').children].forEach((b,i)=>b.onclick=()=>{k=k===i?-1:i;gv();$('et').children[i].focus({preventScroll:true})});
+ if(k<0){const a=E.map((e,i)=>avg(P.filter(x=>x.e===i))),mx=Math.max(...a,...E.map(e=>e[1]));$('etT').textContent='Dias médios por etapa';$('etL').innerHTML=E.map((e,i)=>bar(e[0].replace('Reserva de estoque','Reserva').replace('Pendência do fornecedor','Fornecedor'),a[i],e[1],mx,a[i]?n1(a[i])+' d':'sem')).join('');$('etF').textContent='O traço marca a meta. Roxo escuro: média acima da meta.'}
+ else{const l=P.filter(x=>x.e===k).sort((a,b)=>b.d-a.d),g=E[k][1],mx=Math.max(g,...l.map(x=>x.d));$('etT').textContent=E[k][0]+', meta de '+g+' dias';$('etL').innerHTML=l.slice(0,7).map(x=>bar(x.id,x.d,g,mx,x.d+' d')).join('')||'Nenhum ativo nesta etapa.';$('etF').textContent=l.length>7?'Os 7 mais antigos de '+l.length+'. Toque de novo na etapa para voltar.':'Toque de novo na etapa para voltar.'}
+ const M=MS.map((_,i)=>[val(H.filter(x=>x.m===i)),val(P.filter(x=>x.m===i))]),mx=Math.max(...M.map(a=>a[0]+a[1]));
+ $('gvm').innerHTML=M.map(([a,b],i)=>`<div><b>${n1(a+b)}</b><i style="height:${b/mx*76}%"></i><i class="e" style="height:${a/mx*76}%"></i><span>${MS[i]}</span></div>`).join('')};
+$('gvc').innerHTML='<option value="-1">Todos</option>'+CL.map((c,i)=>`<option value="${i}">${c}</option>`).join('');
+$('gvc').onchange=e=>{cl=+e.target.value;gv()};
+gv();
+
+// Painel (dados fictícios): ano, mês, filial, moeda, valor, capturado
+const R={BRL:1,USD:5.4,EUR:5.85},D=[[2024,2,'São Paulo','USD',185000,1],[2024,5,'Rio de Janeiro','BRL',620000,1],[2024,8,'Minas Gerais','BRL',410000,1],[2024,11,'Santa Catarina','EUR',92000,1],[2025,1,'Minas Gerais','BRL',540000,1],[2025,4,'Rio de Janeiro','BRL',780000,1],[2025,7,'São Paulo','USD',240000,1],[2025,10,'Santa Catarina','BRL',365000,1],[2026,2,'São Paulo','USD',310000,1],[2026,4,'Rio de Janeiro','BRL',890000,0],[2026,6,'Minas Gerais','BRL',470000,0],[2026,9,'Santa Catarina','EUR',205000,0],[2026,11,'São Paulo','BRL',1100000,0]];
+let y=0,m='BRL';
+const f=v=>new Intl.NumberFormat('pt-BR',{style:'currency',currency:m,notation:'compact',maximumFractionDigits:2}).format(v);
+const sum=l=>l.reduce((a,r)=>a+r[4]*R[r[3]]/R[m],0);
+const dash=()=>{const l=D.filter(r=>!y||r[0]===y),t=sum(l),mo=[...'JFMAMJJASOND'].map((n,i)=>[n,sum(l.filter(r=>r[1]===i+1))]),mx=Math.max(...mo.map(a=>a[1]));
+ $('k1').textContent=f(t);$('k2').textContent=Math.round(sum(l.filter(r=>r[5]))/t*100)+'%';$('k3').textContent=l.length;
+ $('cols').innerHTML=mo.map(([n,v])=>`<div title="${v?f(v):'Sem ganhos'}"><i style="height:${v/mx*82}%"></i>${n}</div>`).join('');
+ const b=[...new Set(D.map(r=>r[2]))].map(n=>[n,sum(l.filter(r=>r[2]===n))]).sort((a,b)=>b[1]-a[1]);
+ $('fil').innerHTML=b.map(([n,v])=>`<div class="hb"><div><span>${n}</span><b>${f(v)}</b></div><i style="width:${v/b[0][1]*100}%"></i></div>`).join('')};
+seg('yr',[[0,'Todos'],[2024,'2024'],[2025,'2025'],[2026,'2026']],()=>y,v=>{y=v;dash()});
+seg('cu',[['BRL','R$'],['USD','US$'],['EUR','€']],()=>m,v=>{m=v;dash()});
+dash();
+
+// Abas dos projetos
+const tb=[...document.querySelectorAll('[role=tab]')],show=i=>{tb.forEach((t,j)=>{t.setAttribute('aria-selected',i===j);t.tabIndex=i===j?0:-1;$(t.getAttribute('aria-controls')).hidden=i!==j});$('log').scrollTop=1e6};
+tb.forEach((t,i)=>{t.onclick=()=>show(i);t.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){const n=(i+d+tb.length)%tb.length;show(n);tb[n].focus()}}});
+show(0);
+document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{const i=+b.dataset.t;show(i);tb[i].focus({preventScroll:true});tb[i].scrollIntoView({block:'start'})});
+}
+</script>
+</body>
+</html>
